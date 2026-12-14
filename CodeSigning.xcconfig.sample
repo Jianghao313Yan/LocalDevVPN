@@ -1,19 +1,10 @@
-// Your Team ID. 
-// If you have a paid Apple Developer account, you can find your Team ID at 
-// https://developer.apple.com/account/#/membership
-DEVELOPMENT_TEAM = 95J8WZ4TN8
-
-// Prefix of unique bundle IDs registered to you in Apple Developer Portal.
-// You need to register:
-//   - com.myuniquename.StosVPN.TunnelProv
-ORG_IDENTIFIER = com.stossy11
-
-// Signing style: Manual or Automatic
+// Signing defaults for this fork.
+// For local automatic signing, Xcode selects the registered profiles.
+DEVELOPMENT_TEAM = W64S2HDJQV
+ORG_IDENTIFIER = com.qiangyan
 CODE_SIGN_STYLE = Automatic
 
-// For Automatic signing, leave PROVISIONING_PROFILE_SPECIFIER empty.
-// If using Manual signing, specify the name or UUID of the provisioning profile:
-// PROVISIONING_PROFILE_SPECIFIER =
-
-// Automatic signing lets Xcode select the appropriate development certificate.
-// Set CODE_SIGN_IDENTITY only when using manual signing.
+// The GitHub Actions workflow sets these from separate provisioning profiles.
+// Leave empty for local automatic signing.
+APP_PROVISIONING_PROFILE_SPECIFIER =
+TUNNEL_PROVISIONING_PROFILE_SPECIFIER =
